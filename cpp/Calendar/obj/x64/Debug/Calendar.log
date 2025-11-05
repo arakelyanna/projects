@@ -1,0 +1,10 @@
+﻿  Validating sources
+  Copying sources remotely to 'localhost'
+  Validating architecture
+  Validating architecture
+  Starting remote build
+  Compiling sources:
+  calendar.cpp
+C:\Users\HP\Desktop\synopsys\cpp\Calendar\calendar.cpp(18,43): warning : multi-character character constant [-Wmultichar]
+  Linking objects
+  Calendar.vcxproj -> C:\Users\HP\Desktop\synopsys\cpp\Calendar\bin\x64\Debug\Calendar.out

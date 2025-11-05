@@ -1,0 +1,1 @@
+g++ -o "/home/arakelyanna/projects/Calendar/bin/x64/Debug/Calendar.out" -Wl,--no-undefined -Wl,-z,relro -Wl,-z,now -Wl,-z,noexecstack /home/arakelyanna/projects/Calendar/obj/x64/Debug/calendar.o /home/arakelyanna/projects/Calendar/obj/x64/Debug/main.o

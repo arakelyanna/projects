@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\HP\Desktop\synopsys\cpp\JSON\json.h(370,1): warning C4715: 'JSON_Parser::parse_value': not all control paths return a value
+  JSON.vcxproj -> C:\Users\HP\Desktop\synopsys\cpp\JSON\x64\Debug\JSON.exe
